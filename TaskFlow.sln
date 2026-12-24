@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{EB57A676-F250-4A23-92F9-08DCBBABC03A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlow.Api", "src\TaskFlow.Api\TaskFlow.Api.csproj", "{9C613FDC-DE65-430C-B528-DCD814BBBFE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlow.Application", "src\TaskFlow.Application\TaskFlow.Application.csproj", "{0291BB85-72C2-4BDB-9A6C-BDA24F458717}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlow.Domain", "src\TaskFlow.Domain\TaskFlow.Domain.csproj", "{0229918D-4F05-47AC-BF7E-BA6D04D492F0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlow.Infrastructure", "src\TaskFlow.Infrastructure\TaskFlow.Infrastructure.csproj", "{492940BD-B4CF-40B4-9D27-0B5C900A50A1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{A0A0401B-95F2-42BE-BA10-1D071F0DB4B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlow.IntegrationTests", "tests\TaskFlow.IntegrationTests\TaskFlow.IntegrationTests.csproj", "{523E8E83-E139-4C00-8552-7AA17469FDAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlow.UnitTests", "tests\TaskFlow.UnitTests\TaskFlow.UnitTests.csproj", "{03FD59F1-814F-479E-AED3-3879447985A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9C613FDC-DE65-430C-B528-DCD814BBBFE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C613FDC-DE65-430C-B528-DCD814BBBFE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C613FDC-DE65-430C-B528-DCD814BBBFE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C613FDC-DE65-430C-B528-DCD814BBBFE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0291BB85-72C2-4BDB-9A6C-BDA24F458717}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0291BB85-72C2-4BDB-9A6C-BDA24F458717}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0291BB85-72C2-4BDB-9A6C-BDA24F458717}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0291BB85-72C2-4BDB-9A6C-BDA24F458717}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0229918D-4F05-47AC-BF7E-BA6D04D492F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0229918D-4F05-47AC-BF7E-BA6D04D492F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0229918D-4F05-47AC-BF7E-BA6D04D492F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0229918D-4F05-47AC-BF7E-BA6D04D492F0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{492940BD-B4CF-40B4-9D27-0B5C900A50A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{492940BD-B4CF-40B4-9D27-0B5C900A50A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{492940BD-B4CF-40B4-9D27-0B5C900A50A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{492940BD-B4CF-40B4-9D27-0B5C900A50A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{523E8E83-E139-4C00-8552-7AA17469FDAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{523E8E83-E139-4C00-8552-7AA17469FDAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{523E8E83-E139-4C00-8552-7AA17469FDAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{523E8E83-E139-4C00-8552-7AA17469FDAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03FD59F1-814F-479E-AED3-3879447985A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03FD59F1-814F-479E-AED3-3879447985A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03FD59F1-814F-479E-AED3-3879447985A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03FD59F1-814F-479E-AED3-3879447985A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9C613FDC-DE65-430C-B528-DCD814BBBFE0} = {EB57A676-F250-4A23-92F9-08DCBBABC03A}
+		{0291BB85-72C2-4BDB-9A6C-BDA24F458717} = {EB57A676-F250-4A23-92F9-08DCBBABC03A}
+		{0229918D-4F05-47AC-BF7E-BA6D04D492F0} = {EB57A676-F250-4A23-92F9-08DCBBABC03A}
+		{492940BD-B4CF-40B4-9D27-0B5C900A50A1} = {EB57A676-F250-4A23-92F9-08DCBBABC03A}
+		{523E8E83-E139-4C00-8552-7AA17469FDAD} = {A0A0401B-95F2-42BE-BA10-1D071F0DB4B4}
+		{03FD59F1-814F-479E-AED3-3879447985A6} = {A0A0401B-95F2-42BE-BA10-1D071F0DB4B4}
+	EndGlobalSection
+EndGlobal
