@@ -48,6 +48,10 @@ if (app.Configuration.GetValue("Swagger:Enabled", app.Environment.IsDevelopment(
     app.UseSwaggerUI(o => o.DocumentTitle = "TaskFlow API");
 }
 
+// The demo client in wwwroot (index.html) talks to the API from the same origin.
+app.UseDefaultFiles();
+app.UseStaticFiles();
+
 app.UseAuthentication();
 app.UseAuthorization();
 

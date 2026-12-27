@@ -4,7 +4,9 @@
 ![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791)
 
-**Live API (Swagger UI):** https://taskflow-api-demo.vercel.app/swagger
+**Live demo:** https://taskflow-api-demo.vercel.app · **API docs:** https://taskflow-api-demo.vercel.app/swagger
+
+The demo page is a small HTML and JavaScript client in `src/TaskFlow.Api/wwwroot`, served by the API itself, so it calls the API from the same origin.
 
 A small task management REST API built with **ASP.NET Core 8**, **EF Core** and **PostgreSQL**.
 Users register, log in with a JWT, and manage their own projects and tasks with paging and filtering.

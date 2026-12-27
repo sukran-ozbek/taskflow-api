@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow · projects and tasks</title>
+  <meta name="description" content="Demo client for the TaskFlow REST API: sign up, create projects and manage tasks.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="banner">Portfolio demo. Use a made-up email address; data lives in a shared demo database.</div>
+  <header class="top">
+    <div class="brand">Task<span>Flow</span></div>
+    <nav>
+      <span id="who" class="muted hidden"></span>
+      <button id="logout" class="secondary small hidden">Log out</button>
+      <a href="/swagger">API docs</a>
+      <a href="https://github.com/sukran-ozbek/taskflow-api">Code</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="auth" class="card" style="max-width: 420px; margin: 32px auto;">
+      <h1>Welcome to TaskFlow</h1>
+      <p class="lead">A small client for an ASP.NET Core 8 API with JWT sign-in, paging and filtering.</p>
+      <div class="tabs">
+        <button id="tab-login" class="active" type="button">Log in</button>
+        <button id="tab-register" type="button">Create account</button>
+      </div>
+      <div id="auth-error" class="error hidden"></div>
+      <form id="auth-form">
+        <div class="field hidden" id="name-field">
+          <label for="displayName">Name</label>
+          <input id="displayName" autocomplete="name" maxlength="100">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" autocomplete="email" required maxlength="256" placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" autocomplete="current-password" required>
+          <div class="muted hidden" id="pw-hint">At least 8 characters, with a letter and a digit.</div>
+        </div>
+        <button id="auth-submit" type="submit" style="width: 100%;">Log in</button>
+      </form>
+    </section>
+
+    <section id="app" class="grid-2 hidden">
+      <aside class="card">
+        <h2>Projects</h2>
+        <form id="project-form" class="field">
+          <input id="project-name" placeholder="New project name" maxlength="100" required>
+          <button type="submit" class="small" style="margin-top: 8px; width: 100%;">Add project</button>
+        </form>
+        <ul id="projects" class="list"></ul>
+      </aside>
+
+      <section class="card">
+        <div id="no-project" class="empty">Create or pick a project to see its tasks.</div>
+        <div id="project-view" class="hidden">
+          <div class="row" style="justify-content: space-between; align-items: center; margin-bottom: 12px;">
+            <div>
+              <h2 id="project-title" style="margin: 0;"></h2>
+              <div id="project-meta" class="muted"></div>
+            </div>
+            <div class="row" style="align-items: center;">
+              <select id="status-filter" style="width: auto;" aria-label="Filter by status">
+                <option value="">All statuses</option>
+                <option value="Todo">To do</option>
+                <option value="InProgress">In progress</option>
+                <option value="Done">Done</option>
+              </select>
+              <button id="delete-project" class="danger small" type="button">Delete project</button>
+            </div>
+          </div>
+          <div id="app-error" class="error hidden"></div>
+          <form id="task-form" class="row" style="margin-bottom: 16px;">
+            <div class="field" style="flex: 3 1 220px;">
+              <label for="task-title">New task</label>
+              <input id="task-title" maxlength="200" required placeholder="What needs doing?">
+            </div>
+            <div class="field">
+              <label for="task-priority">Priority</label>
+              <select id="task-priority">
+                <option value="Low">Low</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="High">High</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="task-due">Due date</label>
+              <input id="task-due" type="date">
+            </div>
+            <div class="field" style="flex: 0 0 auto;"><button type="submit">Add</button></div>
+          </form>
+          <table>
+            <thead><tr><th>Task</th><th>Priority</th><th>Due</th><th>Status</th><th></th></tr></thead>
+            <tbody id="tasks"></tbody>
+          </table>
+          <div class="row" style="justify-content: space-between; margin-top: 12px; align-items: center;">
+            <span id="page-info" class="muted"></span>
+            <div class="row">
+              <button id="prev" class="secondary small" type="button">Previous</button>
+              <button id="next" class="secondary small" type="button">Next</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer>TaskFlow · ASP.NET Core 8, EF Core, PostgreSQL · Clean Architecture</footer>
+  <script src="app.js"></script>
+</body>
+</html>
