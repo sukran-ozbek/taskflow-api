@@ -8,6 +8,8 @@ using TaskFlow.Infrastructure.Persistence;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Configuration.UseDatabaseUrlFromEnvironment();
+
 builder.Services
     .AddApplication()
     .AddInfrastructure(builder.Configuration);

@@ -21,4 +21,5 @@ ENV ASPNETCORE_HTTP_PORTS=8080
 EXPOSE 8080
 COPY --from=build /app .
 USER $APP_UID
-ENTRYPOINT ["dotnet", "TaskFlow.Api.dll"]
+# Hosts such as Vercel, Render and Railway pass the port in $PORT; default to 8080 elsewhere.
+ENTRYPOINT ["sh", "-c", "ASPNETCORE_HTTP_PORTS=${PORT:-8080} exec dotnet TaskFlow.Api.dll"]
